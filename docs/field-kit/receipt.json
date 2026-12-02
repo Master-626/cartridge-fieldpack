@@ -1,0 +1,88 @@
+{
+  "files": [
+    {
+      "bytes": 1559,
+      "path": "lessons/count.html",
+      "sha256": "c6a81dcd95bfcab255c1c5d6b7dab86ac31905eba65346aac4c7cc573655ae28"
+    },
+    {
+      "bytes": 1585,
+      "path": "lessons/mark.html",
+      "sha256": "70564d60c33f51227235cc66e68b1a0bc83840cbbd45cf2ea1256a4df08a079c"
+    },
+    {
+      "bytes": 756,
+      "path": "shared/notebook.css",
+      "sha256": "cbe232c14495dc160203db1a5616d1b7cf0fc190019ef6d0362c008338458126"
+    },
+    {
+      "bytes": 497133,
+      "path": "shared/transect.png",
+      "sha256": "b8015f5d8bbe4f2895be03a166f789cdad6220e6a097bd57b816a77e0b10aae8"
+    }
+  ],
+  "format": "fieldpack-receipt/1",
+  "items": [
+    "I-MARK",
+    "I-COUNT"
+  ],
+  "reasons": [
+    {
+      "from": "I-MARK",
+      "kind": "selected",
+      "to": "R-MARK"
+    },
+    {
+      "from": "I-COUNT",
+      "kind": "selected",
+      "to": "R-COUNT"
+    },
+    {
+      "from": "R-MARK",
+      "kind": "dependency",
+      "to": "R-STYLE"
+    },
+    {
+      "from": "R-MARK",
+      "from_file": "lessons/mark.html",
+      "kind": "reference",
+      "to": "R-STYLE",
+      "to_file": "shared/notebook.css"
+    },
+    {
+      "from": "R-MARK",
+      "from_file": "lessons/mark.html",
+      "kind": "reference",
+      "to": "R-CARD",
+      "to_file": "shared/transect.png"
+    },
+    {
+      "from": "R-COUNT",
+      "kind": "dependency",
+      "to": "R-STYLE"
+    },
+    {
+      "from": "R-COUNT",
+      "from_file": "lessons/count.html",
+      "kind": "reference",
+      "to": "R-STYLE",
+      "to_file": "shared/notebook.css"
+    },
+    {
+      "from": "R-COUNT",
+      "from_file": "lessons/count.html",
+      "kind": "reference",
+      "to": "R-CARD",
+      "to_file": "shared/transect.png"
+    }
+  ],
+  "resources": [
+    "R-MARK",
+    "R-COUNT",
+    "R-STYLE",
+    "R-CARD"
+  ],
+  "selection_sha256": "447584f29be66a822716c40861773e85d3c1bdff9846c12132f0d1ac3d85a341",
+  "source_sha256": "bf56944b71bfec853282c8a803ad3bfcb4464cdddf51c319aa25c7089ba83b92",
+  "subset_sha256": "e324030bd15ae844346b358eafa53e48c6c85bddb2cbf139a068ef6d0102c167"
+}

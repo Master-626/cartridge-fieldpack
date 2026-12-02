@@ -1,0 +1,8 @@
+{
+  "format": "fieldpack-selection/1",
+  "items": [
+    "I-MARK",
+    "I-COUNT"
+  ],
+  "source_sha256": "bf56944b71bfec853282c8a803ad3bfcb4464cdddf51c319aa25c7089ba83b92"
+}

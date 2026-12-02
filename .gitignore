@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.build/
+.venv/
+dist/
+*.egg-info/
+build/
+.coverage
+.nextflow/
+.nextflow.log*
+work/

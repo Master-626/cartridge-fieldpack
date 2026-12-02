@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-rxVUMuCWUI7YzE1BbGIcSqpgZhA19hzxSZiF2MOeSTI='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Cartridge Fieldpack · Selection desk</title><style>*{box-sizing:border-box}:root{--ink:#162b42;--muted:#4d5d69;--sea:#123f8c;--ocean:#103670;--wave:#dfeaf4;--sand:#f4f0e2;--paper:#fffdf5;--sun:#ffda61;--line:#c9c5b4;--danger:#86351d;font:16px/1.48 "Segoe UI",system-ui,sans-serif}body{margin:0;background:var(--sand);color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer;color:var(--sea);font-weight:650;border:1px solid #8295a7;background:var(--paper);padding:.48em .85em;border-radius:3px}button:hover{background:var(--wave)}button:disabled{cursor:not-allowed;opacity:.55}a{color:var(--sea)}:focus-visible{outline:3px solid #ac5600;outline-offset:3px}button:focus-visible{position:relative;z-index:1}.skip{position:absolute;left:6px;top:-90px;background:var(--sun);padding:.7em;z-index:4}.skip:focus{top:6px}.wrap{width:min(1300px,94%);margin:auto}.top{background:var(--ocean);color:#fff}.bar,.logotype,.sheethead,.dialogtop,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}.bar{min-height:51px}.logotype{font-weight:700;font-size:1.05rem;justify-content:flex-start;letter-spacing:-.02em}.logotype svg{color:var(--sun)}.edition{font-size:.82rem;color:#dce9f8}.mast{margin:24px 0 22px;border:1px solid #a7b8c6;display:grid;grid-template-columns:1fr minmax(290px,35%);background:#e2ebf2;overflow:hidden}.masttext{padding:20px 30px 22px}.smalltitle{margin:0;color:var(--sea);font-size:.83rem;font-weight:650}.smalltitle span{margin:0 .3rem}.mast h1{font:600 clamp(2.5rem,4.4vw,4rem)/1.03 Georgia,serif;letter-spacing:-.055em;margin:5px 0 5px}.masttext>p:last-child{margin:0;font-size:.98rem}.map{position:relative;border-left:1px solid #a7b8c6}.map svg{position:absolute;inset:0;width:100%;height:100%}.map span{position:absolute;bottom:9px;right:12px;background:#eaf2f6;color:var(--ocean);padding:3px 9px;font:12px Georgia,serif}.deskwrap{display:grid;grid-template-columns:minmax(245px,32%) minmax(0,1fr);gap:18px;align-items:start}.index,.sheet{border:1px solid var(--line);background:var(--paper);padding:0 20px 16px;min-width:0}.index{border-top:4px solid var(--sun)}.sheet{border-top:4px solid var(--sea)}.sectionlabel{display:flex;align-items:center;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:.75rem;font-weight:650}.sectionlabel span:last-child{font-family:Georgia,serif;font-size:.83rem;border:1px solid var(--line);border-radius:50%;width:23px;text-align:center}.index h2,.sheet h2,.handoff h2,.dialogtop h2{font:600 1.85rem/1.12 Georgia,serif;letter-spacing:-.045em;margin:6px 0}.hint,#live,.handoff p{margin:3px 0 12px;font-size:.88rem;color:var(--muted)}.course-name{font-size:.92rem;font-weight:700;color:var(--sea);margin:14px 0 8px;overflow-wrap:anywhere}.chapter{margin:10px 0 2px;padding-top:9px;border-top:1px solid var(--line);font-size:.79rem;font-weight:680;color:#405b72;overflow-wrap:anywhere}.lesson{display:flex;gap:12px;align-items:flex-start;padding:8px 7px 8px 8px;border-left:3px solid transparent;cursor:pointer}.lesson:has(input:checked){border-left-color:var(--sea);background:#e7eef4}.lesson input{flex:none;margin:3px 0 0;accent-color:var(--sea);width:18px;height:18px}.lesson span{min-width:0}.lesson b{font-size:.91rem;font-weight:600;overflow-wrap:anywhere}.lesson small{display:block;color:var(--danger);font-size:.74rem}.asideactions{border-top:1px solid var(--line);padding-top:10px;margin-top:12px;display:flex;gap:6px;flex-wrap:wrap}.asideactions button{background:transparent;font-size:.77rem;padding:.22em .5em}.sheethead{flex-wrap:wrap}.sheethead h2{margin:5px 0 2px}#stamp{padding:3px 8px;background:var(--sun);color:#3a341c;border-radius:3px;font-size:.74rem;font-weight:700}#stamp.warn{background:#f0d4c6;color:#60250c}.route{display:flex;background:var(--ocean);color:#fff;padding:13px 15px;gap:0}.station{position:relative;flex:1;min-width:0}.station:not(:last-child):after{content:"";position:absolute;left:34px;right:10px;top:12px;height:1px;background:repeating-linear-gradient(90deg,#92b1d8 0 5px,transparent 5px 9px)}.station strong{display:inline-block;font:600 1.35rem/1 Georgia,serif;background:var(--sun);color:var(--ocean);padding:2px 6px;border-radius:3px}.station span{display:block;margin-top:4px;font-size:.78rem}.modes{display:flex;gap:3px;border-bottom:1px solid #a4b2c2;margin-top:13px;flex-wrap:wrap}.modes button{border:0;border-radius:0;background:transparent;padding:.55em .75em;font-size:.86rem;border-bottom:3px solid transparent}.modes button[aria-pressed=true]{color:var(--ocean);border-bottom-color:var(--sea);background:var(--wave)}#panel h3{margin:14px 0 3px;font:600 1.28rem Georgia,serif}#panel>.help{font-size:.82rem;color:var(--muted);margin:3px 0 8px}.entry{border-top:1px solid #d8d5c8;font-size:.85rem}.entry summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;padding:8px 1px;cursor:pointer;font-weight:600;list-style:none;overflow-wrap:anywhere}.entry summary::-webkit-details-marker{display:none}.entry summary:before{content:"+";color:var(--sea);width:16px;height:16px;background:var(--wave);line-height:16px;text-align:center}.entry[open] summary:before{content:"−"}.entry .badge{margin-left:auto;font-size:.72rem;font-weight:600;background:#f6eabb;color:#544214;padding:1px 6px}.entry-body{margin-left:24px;padding:0 0 8px;color:var(--muted)}.entry-body p{margin:3px 0;overflow-wrap:anywhere}.empty,.issue{background:#eef1e7;padding:11px 13px;margin:9px 0;font-size:.86rem}.issue{background:#f7e3d8;color:#612b16}.issue ul{margin:4px 0}.handoff{margin-top:18px;border:1px solid #b7ad8c;border-left:5px solid var(--sun);background:#f5edcf;padding:13px 20px;display:flex;justify-content:space-between;gap:14px;align-items:center}.handoff h2{font-size:1.31rem}.handoff p{margin:4px 0}.act{display:flex;gap:7px;flex-wrap:wrap}.act button{font-size:.87rem;white-space:nowrap}.primary{background:var(--sea);color:#fff;border-color:var(--sea)}.primary:hover{background:#00275f}.sourceinfo{font-size:.8rem;margin:13px 0 19px;color:var(--muted)}.sourceinfo summary{cursor:pointer}.sourceinfo code{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding:12px 0;font-size:.75rem;color:var(--muted)}dialog{color:var(--ink);width:min(550px,calc(100% - 28px));border:2px solid var(--sea);border-top:6px solid var(--sun);max-height:85vh;background:var(--paper);padding:20px}dialog::backdrop{background:#152e4bbd}.dialogtop h2{font-size:1.65rem}.dialogbody p,dialog p{font-size:.92rem}dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem;background:#e8eef4;padding:10px}dialog input[type=file]{max-width:100%;margin:10px 0}dialog .message{font-weight:600;color:var(--sea)}dialog .error{color:var(--danger)}.sourceinfo p,dialog code{overflow-wrap:anywhere}
+@media(min-width:1450px){.wrap{max-width:1350px}.deskwrap{grid-template-columns:380px minmax(0,1fr)}}
+@media(max-width:780px){.wrap{width:94%}.mast{grid-template-columns:1fr 24%;margin:12px 0}.masttext{padding:13px 16px}.mast h1{font-size:2.55rem}.map span{display:none}.deskwrap{grid-template-columns:1fr;gap:12px}.handoff{align-items:flex-start;flex-direction:column}.index,.sheet{padding:0 13px 13px}.lesson{padding-block:6px}.asideactions{margin-top:6px}.edition{font-size:.72rem}.station span{font-size:.72rem}}
+@media(max-width:410px){.mast{grid-template-columns:1fr 14%}.mast h1{font-size:2.2rem}.modes button{font-size:.78rem;padding:.45em .55em}.bar{gap:5px}.logotype{font-size:.91rem}.route{padding:10px}.map{overflow:hidden}.map svg{width:140px}}
+
+
+/* The dependency drawing is an explanatory figure, not a preview of user HTML. */
+.flow{background:#e6eff7;border:1px solid #a7bed2;padding:10px 14px;margin-bottom:0}
+.dependency{display:grid;grid-template-columns:minmax(0,1fr) 42px minmax(0,1.3fr);align-items:center;min-height:92px}
+.stops,.asset{display:grid;gap:3px;min-width:0}.routetitle{color:#22466e;font-size:.72rem;font-weight:700}
+.stop{color:#193b6a;background:#fffdf5;border:1px solid #b0bdc9;border-left:4px solid #e8b82d;padding:4px 8px;font-size:.82rem;font-weight:650;overflow-wrap:anywhere}
+.flowlink{height:2px;position:relative;background:#7893b0;min-width:0}.flowlink:after{content:"";position:absolute;top:-4px;right:0;border-left:6px solid #426d9a;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.flowlink i{position:absolute;top:-4px;width:9px;height:9px;border-radius:50%;background:#ffd34e;border:1px solid #234977;animation:trace-route .75s ease-out both}
+@keyframes trace-route{from{left:0}to{left:calc(100% - 9px)}}
+.asset{border:1px solid #aab8c2;background:#fffdf5;padding:5px 9px}.asset img{display:block;width:100%;height:57px;object-fit:contain;background:#f2ecdc}
+.trace{font:650 .76rem/1.3 "Segoe UI",sans-serif;text-align:left;text-decoration:underline;text-underline-offset:2px;color:var(--sea);border:0;background:transparent;padding:1px 0;overflow-wrap:anywhere}.noasset{font-size:.81rem}
+.delta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#f3f0df;border:1px solid #b9bcae;border-top:0}.delta>div{padding:5px 9px}.delta>div+div{border-left:1px solid #c7cbbd}.delta b,.delta span{display:block}.delta b{font-size:.74rem;color:#284456}.delta span{font-size:.81rem;font-variant-numeric:tabular-nums}.delta>div:nth-child(2){background:#f9e6a9}
+.route{align-items:center;gap:14px;padding:5px 9px}.station{flex:none;display:flex;align-items:center;gap:5px}.station:not(:last-child):after{content:none}.station strong{font:650 .8rem "Segoe UI",sans-serif;padding:0;color:#ffde73;background:transparent}.station span{margin:0;font-size:.73rem}
+.chapter{position:relative;padding-left:16px}.chapter:before{content:"";position:absolute;left:2px;bottom:6px;width:7px;height:7px;background:#526f8e;transform:rotate(45deg)}
+.lesson{position:relative;margin-left:10px;border-left:1px solid #a3b2bd;padding-left:14px}.lesson:before{content:"";position:absolute;top:18px;left:0;width:8px;height:1px;background:#8da3b5}
+@media(prefers-reduced-motion:reduce){.flowlink i{animation:none;left:calc(100% - 9px)}}
+@media(max-width:550px){.dependency{grid-template-columns:minmax(0,.95fr) 18px minmax(0,1.05fr)}.flow{padding:8px}.delta>div{padding:4px}.asset{padding:4px}.route{gap:8px;flex-wrap:wrap}.station span{font-size:.69rem}.delta span{font-size:.74rem}.routetitle{font-size:.67rem}.stop{font-size:.75rem;padding:3px 5px}}
+</style></head>
+<body>
+<a class="skip" href="#review">Skip to the packing sheet</a>
+<header class="top"><div class="wrap bar"><div class="logotype"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="m2 7 10-4 10 4 10-4v22l-10 4-10-4-10 4zM12 3v22M22 7v22"/><path d="m5 18 5-4 5 1 7-5 6 2" stroke-dasharray="2 2"/></g></svg>Cartridge Fieldpack</div><span class="edition">Offline selection desk</span></div></header>
+<main class="wrap"><section class="mast" aria-labelledby="title"><div class="masttext"><p class="smalltitle">Common Cartridge <span aria-hidden="true">/</span> lesson editor</p><h1 id="title">Map your fieldpack.</h1><p>Take the lessons you need. Trace the files that travel with them.</p></div>
+<div class="map" aria-hidden="true"><svg viewBox="0 0 385 155" preserveAspectRatio="xMidYMid slice"><defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#d2deee" stroke-width=".7"/></pattern></defs><rect width="385" height="155" fill="#adcbea"/><path d="M0 0h198l-29 9-5 13-47 14 26 8-11 12-36 4-32 24 9 9-24 7-26 26-23 7Z" fill="#ede6ca"/><g fill="none" stroke="#4a76a4" stroke-width="1" opacity=".69"><path d="M210-6c-33 28-42 20-39 35s-43 12-27 21S93 69 89 82s11 11-18 25S60 133 0 149"/><path d="M247-4c-60 31-61 28-58 41s-42 20-31 27-48 20-48 35-35 19-45 33-42 19-48 27"/><path d="M284-1c-77 34-76 43-76 53s-43 23-38 29-34 15-40 31-33 25-54 42"/><path d="M324-2c-71 25-97 47-99 65s-33 24-41 38-32 19-39 33-31 20-34 26"/><path d="M366 0c-71 29-106 48-116 73s-49 43-53 56-23 20-30 31"/></g><rect width="385" height="155" fill="url(#grid)"/><path d="M86 47 172 80l66-35 49 39" fill="none" stroke="#183e8d" stroke-width="2.5" stroke-dasharray="5 4"/><g fill="#ffd54d" stroke="#183e8d" stroke-width="2.5"><circle cx="86" cy="47" r="5"/><circle cx="172" cy="80" r="6"/><circle cx="238" cy="45" r="5"/><circle cx="287" cy="84" r="5"/></g><g transform="translate(337 26)" fill="#183e8d"><path d="m0 0-4 15 4-3 4 3z"/><text x="0" y="-4" text-anchor="middle" font-size="10">N</text></g></svg><span>Coastal survey / plate A</span></div></section>
+<div class="deskwrap"><aside class="index" aria-labelledby="index-title"><div class="sectionlabel"><span>Source index</span><span aria-hidden="true">01</span></div><h2 id="index-title">Lesson itinerary</h2><p class="hint">Select lessons in their original reading order.</p><div id="lessons"></div><div class="asideactions"><button id="clear" type="button">Clear selection</button><button id="restore" type="button">Restore opening selection</button></div></aside>
+<section id="review" class="sheet" aria-labelledby="sheet-title" tabindex="-1"><div class="sectionlabel"><span>Selection review</span><span aria-hidden="true">02</span></div><div class="sheethead"><h2 id="sheet-title">Packing sheet</h2><span id="stamp"></span></div>
+<p id="live" role="status" aria-live="polite"></p>
+<div id="flow" class="flow" aria-label="Lesson to payload dependency route"></div>
+<div id="delta" class="delta" aria-label="Inventory before and after selection"></div>
+<div id="route" class="route" aria-label="Current itinerary totals"></div>
+<div class="modes" role="group" aria-label="Inspect packing sheet"><button id="included" type="button" aria-pressed="true">Travelling files</button><button id="omitted" type="button" aria-pressed="false">Left behind</button><button id="blocked" type="button" aria-pressed="false">Blockers</button></div>
+<div id="panel"></div></section></div>
+<section class="handoff"><div><h2>Hand off this selection</h2><p>Share a source-bound list of lesson IDs, not course contents. The CLI builds and verifies the cartridge.</p></div><div class="act"><button id="save" class="primary">Export selection</button><button id="load">Import selection</button></div></section>
+<details class="sourceinfo"><summary>Source fingerprint &amp; handling</summary><p>SHA-256: <code id="source"></code></p><p>This workbench contains an inventory of paths and titles, not a content preview. Treat the inventory as course metadata. Nothing is uploaded.</p></details>
+</main><footer><div class="wrap"><b>Cartridge Fieldpack</b><span>Local review · No LMS connection</span></div></footer>
+<dialog aria-labelledby="dialogtitle" id="dialog"><div class="dialogtop"><h2 id="dialogtitle">Selection transfer</h2><button id="close" type="button">Close</button></div><div id="dialogbody"></div></dialog>
+<script type="application/json" id="inventory">{"schema":1,"course":"Pocket Transects","view":"review","source_sha256":"bf56944b71bfec853282c8a803ad3bfcb4464cdddf51c319aa25c7089ba83b92","selected":["I-MARK","I-COUNT"],"lessons":[{"id":"I-MARK","title":"Mark a starting point","path":["Walk the transect"],"resource":"R-MARK","closure":["R-CARD","R-MARK","R-STYLE"],"files":["lessons/mark.html","shared/notebook.css","shared/transect.png"],"issues":[]},{"id":"I-COUNT","title":"Count a short transect","path":["Walk the transect"],"resource":"R-COUNT","closure":["R-CARD","R-COUNT","R-STYLE"],"files":["lessons/count.html","shared/notebook.css","shared/transect.png"],"issues":[]},{"id":"I-INDEX","title":"Index the notebook","path":["Walk the transect"],"resource":"R-INDEX","closure":["R-INDEX","R-STYLE"],"files":["lessons/index.html","shared/notebook.css"],"issues":[]}],"resources":[{"id":"R-MARK","type":"webcontent","href":"lessons/mark.html","files":["lessons/mark.html"],"dependencies":["R-STYLE"],"references":[{"from":"lessons/mark.html","to":"shared/notebook.css","resource":"R-STYLE"},{"from":"lessons/mark.html","to":"shared/transect.png","resource":"R-CARD"}]},{"id":"R-COUNT","type":"webcontent","href":"lessons/count.html","files":["lessons/count.html"],"dependencies":["R-STYLE"],"references":[{"from":"lessons/count.html","to":"shared/notebook.css","resource":"R-STYLE"},{"from":"lessons/count.html","to":"shared/transect.png","resource":"R-CARD"}]},{"id":"R-INDEX","type":"webcontent","href":"lessons/index.html","files":["lessons/index.html"],"dependencies":["R-STYLE"],"references":[{"from":"lessons/index.html","to":"shared/notebook.css","resource":"R-STYLE"}]},{"id":"R-STYLE","type":"webcontent","href":"shared/notebook.css","files":["shared/notebook.css"],"dependencies":[],"references":[]},{"id":"R-CARD","type":"webcontent","href":"shared/transect.png","files":["shared/transect.png"],"dependencies":[],"references":[]},{"id":"R-KEY","type":"webcontent","href":"staff/key.html","files":["staff/key.html"],"dependencies":[],"references":[]}],"sample_plate":"data:image/png;base64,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"}</script><script>(() => {
+"use strict";
+const model=JSON.parse(document.getElementById("inventory").textContent);
+const $=id=>document.getElementById(id);
+function el(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;}
+const all=model.lessons, resources=model.resources, initial=new Set(model.selected||[]), selected=new Set(initial), fmt="fieldpack-selection/1";
+const rmap=new Map(resources.map(r=>[r.id,r]));
+const filesByPath=new Map();
+for(const r of resources)for(const f of r.files||[]){
+  if(!filesByPath.has(f))filesByPath.set(f,[]);
+  filesByPath.get(f).push(r);
+}
+const choices=new Map(), modeButtons=["included","omitted","blocked"];
+let mode="included", serial=0;
+const sealed=model.view==="pack";
+if(sealed){
+  $("title").textContent="Inside the sealed pack.";
+  $("title").nextElementSibling.textContent="This delivered inventory contains only the lessons and files that travelled.";
+  $("index-title").textContent="Delivered itinerary";
+  $("sheet-title").textContent="Sealed packing sheet";
+}
+$("source").textContent=model.source_sha256;
+const lessons=$("lessons");
+lessons.append(el("p",model.course||"Untitled cartridge","course-name"));
+let prev=null;
+for(const lesson of all){
+  const trail=(lesson.path||[]).join(" / ");
+  if(trail && trail!==prev)lessons.append(el("p",trail,"chapter"));
+  prev=trail;
+  const label=el("label",undefined,"lesson");const box=el("input");box.type="checkbox";box.value=lesson.id;
+  const wrap=el("span");wrap.append(el("b",lesson.title||lesson.id));
+  if(lesson.issues.length)wrap.append(el("small","Review blockers"));
+  label.append(box,wrap);lessons.append(label);choices.set(lesson.id,box);
+  box.addEventListener("change",()=>{if(box.checked)selected.add(lesson.id);else selected.delete(lesson.id);update();});
+}
+if(!all.length)lessons.append(el("p","No selectable lessons in this inventory.","empty"));
+function snapshot(){
+  const picked=all.filter(l=>selected.has(l.id)),owners=new Map(), paths=new Map(), issues=[];
+  for(const l of picked){
+    for(const id of new Set(l.closure)){if(!owners.has(id))owners.set(id,[]);owners.get(id).push(l);}
+    for(const p of new Set(l.files)){if(!paths.has(p))paths.set(p,[]);paths.get(p).push(l);}
+    if(l.issues.length)issues.push(l);
+  }
+  return {picked,owners,paths,issues};
+}
+function entry(container,title,badge,lines){
+  const node=el("details",undefined,"entry"),sum=el("summary");
+  sum.append(el("span",title));if(badge)sum.append(el("span",badge,"badge"));
+  const body=el("div",undefined,"entry-body");
+  const populate=()=>{if(node.open&&!body.hasChildNodes()){for(const line of (typeof lines==="function"?lines():lines))body.append(el("p",line));}};
+  node.addEventListener("toggle",populate);
+  node.append(sum,body);container.append(node);
+}
+function reasons(path, owners, picked){
+  const rows=["Needed by: "+owners.map(l=>l.title||l.id).join(" · ")];
+  const assigned=filesByPath.get(path)||[];
+  if(assigned.length)rows.push("Declared by: "+assigned.map(r=>r.id).join(", "));
+  const closure=new Set(picked.flatMap(l=>l.closure));
+  const links=new Set();
+  for(const id of closure){
+    const r=rmap.get(id);if(!r)continue;
+    if((r.dependencies||[]).some(d=>assigned.some(a=>a.id===d)))links.add("Manifest dependency from "+id);
+    for(const ref of r.references||[]){
+      if(ref.to===path)links.add("Local reference: "+ref.from+" → "+ref.to);
+    }
+  }
+  rows.push(...links);return rows;
+}
+function routeStat(label,value){const s=el("div",undefined,"station");s.append(el("strong",String(value)),el("span",label));return s;}
+function flow(data){
+  const {picked,paths}=data,target=$("flow"),delta=$("delta");target.replaceChildren();delta.replaceChildren();
+  const route=el("div",undefined,"dependency"),stops=el("div",undefined,"stops"),art=el("div",undefined,"asset");
+  let key=null;
+  for(const [p,ls] of paths)if(key===null||ls.length>paths.get(key).length)key=p;
+  if(model.sample_plate&&paths.has("shared/transect.png"))key="shared/transect.png";
+  const needed=key===null?[]:paths.get(key);
+  stops.append(el("strong","Lesson stops","routetitle"));
+  if(!needed.length)stops.append(el("span","No stops selected","stop"));
+  for(const l of needed.slice(0,3))stops.append(el("span",l.title||l.id,"stop"));
+  if(needed.length>3)stops.append(el("span","+"+(needed.length-3)+" more","stop"));
+  const link=el("div",undefined,"flowlink");link.setAttribute("aria-hidden","true");link.append(el("i"));
+  art.append(el("strong",needed.length>1?"Shared payload · carried once":key?"Required payload":"No payload","routetitle"));
+  if(key!==null){
+    if(key==="shared/transect.png"&&model.sample_plate){
+      const img=el("img");img.alt="Project example: the original three-station transect observation plate.";img.src=model.sample_plate;art.append(img);
+    }
+    const button=el("button",key,"trace");button.title="Trace this file in the manifest";
+    button.addEventListener("click",()=>{
+      mode="included";panel(snapshot());
+      const row=Array.from($("panel").querySelectorAll(".entry")).find(n=>n.querySelector("summary > span")?.textContent===key);
+      if(row){row.open=true;row.querySelector("summary").focus();}
+    });art.append(button);
+  }else art.append(el("span","Select a lesson to see its route.","noasset"));
+  route.append(stops,link,art);target.append(route);
+  const a=el("div"),b=el("div"),rest=el("div");
+  const counts=(n,f)=>n+" lesson"+(n===1?"":"s")+" / "+f+" file"+(f===1?"":"s");
+  a.append(el("b",sealed?"Sealed inventory":"Source inventory"),el("span",counts(all.length,filesByPath.size)));
+  b.append(el("b","In the selection"),el("span",counts(picked.length,paths.size)));
+  const n=Array.from(filesByPath.keys()).filter(p=>!paths.has(p)).length;
+  rest.append(el("b","Left behind"),el("span",counts(all.length-picked.length,n)));
+  delta.append(a,b,rest);
+}
+function panel(data){
+  const {picked,paths,owners,issues}=data, target=$("panel");target.replaceChildren();
+  modeButtons.forEach(id=>$(id).setAttribute("aria-pressed",String(mode===id)));
+  const sorted=x=>Array.from(x).sort();
+  if(mode==="included"){
+    target.append(el("h3","File manifest"),el("p","Open a path to see why it travels. Shared files are carried once.","help"));
+    for(const p of sorted(paths.keys())){const need=paths.get(p);entry(target,p,need.length>1?"Shared · "+need.length+" lessons":"1 lesson",()=>reasons(p,need,picked));}
+    if(!paths.size)target.append(el("p","Choose a lesson in the itinerary to trace its files.","empty"));
+    if(owners.size){
+      const rs=el("details",undefined,"entry"),sum=el("summary","Resource closure ("+owners.size+")"),b=el("div",undefined,"entry-body");
+      for(const id of sorted(owners.keys())){const r=rmap.get(id);b.append(el("p",id+" · needed by "+owners.get(id).map(x=>x.title||x.id).join(", ")+((r?.dependencies||[]).length?" · depends on "+r.dependencies.join(", "):"")));}
+      rs.append(sum,b);target.append(rs);
+    }
+  }else if(mode==="omitted"){
+    target.append(el("h3","Outside the selection"),el("p","Compared with the inventory in this desk. Nothing here will be copied for this selection.","help"));
+    const remain=sorted(filesByPath.keys()).filter(p=>!paths.has(p));
+    for(const p of remain){const rs=filesByPath.get(p);entry(target,p,"Not included",["Outside the chosen lessons’ file closure.","Declared by: "+rs.map(r=>r.id).join(", ")]);}
+    const notCarried=resources.filter(r=>!owners.has(r.id));
+    if(notCarried.length){
+      const list=notCarried.map(r=>r.id+" · "+(r.type||"resource"));
+      entry(target,"Resources left behind ("+notCarried.length+")","Not included",list);
+    }
+    if(!remain.length&&!notCarried.length)target.append(el("p","No additional resources in this inventory. A sealed pack only lists its own contents.","empty"));
+  }else{
+    target.append(el("h3","Pack blockers"),el("p","Only issues recorded for selected lessons are shown. The CLI rechecks the source when it builds.","help"));
+    if(!issues.length)target.append(el("p",picked.length?"No recorded blockers for these lessons.":"Choose a lesson before exporting a selection.","empty"));
+    for(const l of issues){const line=el("div",undefined,"issue"),ul=el("ul");line.append(el("strong",l.title||l.id));for(const i of l.issues)ul.append(el("li",i));line.append(ul);target.append(line);}
+  }
+}
+function update(){
+  for(const [id,box] of choices)box.checked=selected.has(id);
+  const s=snapshot(),n=s.picked.length, bad=s.issues.length;
+  $("stamp").textContent=bad?"Needs repair":n?"Ready to export":"Not selected";$("stamp").classList.toggle("warn",!!bad);
+  $("live").textContent=bad?bad+" selected lesson"+(bad===1?" has":"s have")+" blockers. See Blockers before export.":n?n+" of "+all.length+" lessons selected. Files follow their dependencies.":"Nothing selected. Choose your first lesson.";
+  $("route").replaceChildren(routeStat("Selected lessons",n),routeStat("Resources",s.owners.size),routeStat("Payload files",s.paths.size));
+  flow(s);
+  $("save").disabled=!n||!!bad;$("clear").disabled=!n;
+  $("restore").disabled=all.every(l=>initial.has(l.id)===selected.has(l.id));panel(s);
+}
+function replace(ids){selected.clear();for(const id of ids)selected.add(id);update();}
+$("clear").addEventListener("click",()=>replace([]));$("restore").addEventListener("click",()=>replace(initial));
+modeButtons.forEach(id=>$(id).addEventListener("click",()=>{mode=id;panel(snapshot());}));
+const dialog=$("dialog"),body=$("dialogbody");
+function open(title){serial++;$("dialogtitle").textContent=title;body.replaceChildren();dialog.showModal();}
+dialog.addEventListener("close",()=>serial++);$("close").addEventListener("click",()=>dialog.close());
+function selection(){return {format:fmt,source_sha256:model.source_sha256,items:all.filter(l=>selected.has(l.id)).map(l=>l.id)};}
+$("save").addEventListener("click",()=>{
+  if($("save").disabled)return;open("Export selection");const obj=selection(), json=JSON.stringify(obj,null,2)+"\n";
+  body.append(el("p","This handoff contains the source fingerprint and "+obj.items.length+" lesson IDs. Keep the original cartridge for the build."));
+  const details=el("details");details.append(el("summary","Inspect JSON"),el("pre",json));body.append(details);
+  const download=el("button","Download selection JSON","primary");
+  download.addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([json],{type:"application/json"}));const a=el("a");a.href=url;a.download="selection.json";body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+  body.append(el("p","From the unpacked release, replace course.imscc with your source:"),el("pre","python cartridge-fieldpack.pyz pack course.imscc selection.json --out my-fieldpack\npython cartridge-fieldpack.pyz verify course.imscc my-fieldpack"),download);
+});
+$("load").addEventListener("click",()=>{
+  open("Import selection");body.append(el("p","Import a JSON made for this exact source. The current draft stays unchanged until you apply it."));
+  const label=el("label","Selection JSON file"),file=el("input");file.type="file";file.accept=".json,application/json";file.id="jsonfile";label.htmlFor=file.id;
+  const msg=el("p","Choose a file to inspect.","message");msg.setAttribute("role","status");
+  const apply=el("button","Apply imported selection","primary");apply.disabled=true;let pending=null,version=0;
+  file.addEventListener("change",async()=>{
+    const token=serial,v=++version;pending=null;apply.disabled=true;msg.className="message";const f=file.files[0];if(!f)return;
+    try{
+      if(f.size>1024*1024)throw Error("Selection exceeds the 1 MiB limit.");
+      let obj;try{obj=JSON.parse(await f.text())}catch{throw Error("Not valid JSON. Choose a selection exported by Fieldpack.")}
+      if(token!==serial||v!==version)return;
+      if(!obj||Array.isArray(obj)||obj.format!==fmt||Object.keys(obj).sort().join("|")!=="format|items|source_sha256")throw Error("Unknown selection format.");
+      if(obj.source_sha256!==model.source_sha256)throw Error("Source fingerprint does not match. Open the matching source or choose a new selection.");
+      if(!Array.isArray(obj.items)||!obj.items.length||new Set(obj.items).size!==obj.items.length||!obj.items.every(id=>typeof id==="string"&&choices.has(id)))throw Error("Lesson IDs are empty, duplicated, or not present in this desk.");
+      pending=obj.items;apply.disabled=false;msg.textContent=pending.length+" matching lesson"+(pending.length===1?"":"s")+". Ready to apply.";
+    }catch(e){if(token===serial&&v===version){msg.className="message error";msg.textContent=e.message;}}
+  });
+  apply.addEventListener("click",()=>{if(!pending)return;replace(pending);dialog.close();});
+  body.append(label,el("br"),file,msg,apply);
+});
+update();
+})();
+</script></body></html>

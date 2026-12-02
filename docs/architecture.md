@@ -1,0 +1,10 @@
+# How a fieldpack travels
+
+An instructional designer starts with a local, static 1.1 cartridge. A teacher should receive a usable excerpt, not a ZIP full of unrelated lessons. The unit of selection is a leaf in the source organization, not the resource ID or its filename: two lessons can point to the same resource without becoming the same item.
+
+1. **Read the source.** The engine reads the ZIP and manifest as data. It indexes the organization tree, resource declarations and the supported local references. It never opens lesson HTML as a page, asks for an LMS token, runs course scripts or resolves a remote resource.
+2. **Review the cost of a choice.** The generated HTML contains a catalog model, not the original lesson document. Adding a lesson means adding its required resource closure. A dependency shared by two selections travels once. If a selected resource declares an unexpected file, that is a reason to review the source, not a reason to silently drop it.
+3. **Commit.** A selection records the exact input ZIP's SHA-256. Repacking the source invalidates the old selection even if its visible text is unchanged. The CLI reruns the selection against the source. The new cartridge preserves selected organization context and includes the required declared assets. The source is not modified.
+4. **Verify and hand off.** Reopen the deliverable against the original rather than trusting a screenshot or a counted row. Share the **subset cartridge** with learners. Keep the catalog HTML, selection and receipt with staff: metadata about material that did not travel can itself be sensitive.
+
+This is not a content censor, scanner for teacher secrets, general CSS/HTML interpreter, accessibility certification, or full Common Cartridge/LMS importer. If the selected lesson declares or links private content, that material may properly be in its closure; inspect the list, fix the original course and make a fresh selection. See [format boundaries](format.md), [worked example](example.md) and the executable tests.

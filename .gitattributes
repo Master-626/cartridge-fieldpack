@@ -1,0 +1,19 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webm binary
+*.mp4 binary
+*.pyz binary
+*.zip binary
+*.tsv text eol=lf
+*.log text eol=lf
+
+*.epub binary
+*.wav binary
+*.m4a binary
+*.brf binary
+*.pdf binary
+*.docx binary
+*.ogg binary
+
+*.imscc binary
