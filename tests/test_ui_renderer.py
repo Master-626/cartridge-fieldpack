@@ -18,7 +18,8 @@ class StaticDeskPrivacy(unittest.TestCase):
                              "dependencies":[],"contents":sentinel,"references":[
                                  {"from":"a.txt","to":"a.txt","resource":"r","context":sentinel}]}]}
         doc=render(model)
-        self.assertNotIn(sentinel,doc);self.assertNotIn(hostile,doc)
+        self.assertNotIn(sentinel,doc)
+        self.assertNotIn(hostile,doc)
         m=re.search(r'<script type="application/json" id="inventory">(.*?)</script>',doc,re.S)
         self.assertEqual(json.loads(m[1])["course"],hostile)
         self.assertEqual(doc.count('id="inventory"'),1)

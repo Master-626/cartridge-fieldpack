@@ -39,7 +39,9 @@ fieldpack/assets/pocket-plate.png
 fieldpack/engine.py
 fieldpack/web.py
 pyproject.toml
+tests/test_cli.py
 tests/test_engine.py
+tests/test_engine_regressions.py
 tests/test_fixture_handoff.py
 tests/test_ui_browser.py
 tests/test_ui_renderer.py

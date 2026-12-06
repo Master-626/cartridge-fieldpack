@@ -17,17 +17,23 @@ if __name__=="__main__":
         subprocess.run([sys.executable,"-B","-m","fieldpack","review","examples/course.imscc","--selection","examples/selection.json","--out",str(desk)],cwd=ROOT,check=True)
         data=(desk/"index.html").read_bytes()
         samples=ROOT/"docs"/"field-kit"
-        if not args.check:samples.mkdir(exist_ok=True)
+        if not args.check:
+            samples.mkdir(exist_ok=True)
         with zipfile.ZipFile(dest/"subset.imscc") as z:
             plate=z.read("shared/transect.png")
-        if args.check: assert (samples/"transect.png").read_bytes()==plate
-        else: (samples/"transect.png").write_bytes(plate)
+        if args.check:
+            assert (samples/"transect.png").read_bytes()==plate
+        else:
+            (samples/"transect.png").write_bytes(plate)
         for name in ("subset.imscc","selection.json","receipt.json"):
             if args.check:
                 assert (samples/name).read_bytes()==(dest/name).read_bytes(),name
-            else:(samples/name).write_bytes((dest/name).read_bytes())
+            else:
+                (samples/name).write_bytes((dest/name).read_bytes())
     site=ROOT/"docs/demo.html"
     if args.check:
-        if site.read_bytes()!=data:raise SystemExit("Stale example. Rebuild with tools/build_demo.py")
-    else:site.write_bytes(data)
+        if site.read_bytes()!=data:
+            raise SystemExit("Stale example. Rebuild with tools/build_demo.py")
+    else:
+        site.write_bytes(data)
     print("Offline homepage example checked:",len(data),"bytes")

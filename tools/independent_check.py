@@ -6,7 +6,6 @@ import hashlib
 import json
 import posixpath
 import struct
-import sys
 import zipfile
 import zlib
 from html.parser import HTMLParser
