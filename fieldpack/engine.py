@@ -86,7 +86,7 @@ def parse_json(data):
 # URL encodings and query strings are intentionally out of profile.
 def part_ok(s):
     return (1 <= len(s) <= 120 and re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_. -]*", s)
-            and not s.endswith((".", " ")) and s.split(".")[0].lower() not in
+            and not s.endswith((".", " ")) and s.split(".")[0].rstrip(" ").lower() not in
             {"con", "prn", "aux", "nul", *("com%d" % i for i in range(1, 10)),
              *("lpt%d" % i for i in range(1, 10))})
 
@@ -99,9 +99,11 @@ def safe_path(p):
 
 def target(origin, url):
     need(isinstance(url, str) and 0 < len(url) <= 512 and url == url.strip()
-         and not re.search(r"[\x00-\x1f\x7f%?:\\]", url)
+         and not re.search(r"[\x00-\x1f\x7f%?\\]", url)
          and not url.startswith("/"), "remote, dynamic or unsupported reference")
     path, sep, anchor = url.partition("#")
+    # Colons are allowed in fragment IDs, never in reference paths or schemes.
+    need(":" not in path, "remote, dynamic or unsupported reference")
     need(not sep or re.fullmatch(r"[A-Za-z0-9_.:-]*", anchor), "unsupported fragment")
     if not path:
         return origin
@@ -556,17 +558,17 @@ class Cartridge:
         need(isinstance(ids,list) and 0 < len(ids) <= ITEM_COUNT and all(self._valid_id(i) for i in ids)
              and len(set(ids)) == len(ids), "selection must contain distinct lesson identifiers")
         requested = set(ids)
-        chosen = [l for l in self.lessons if l["id"] in requested]
+        chosen = [lesson for lesson in self.lessons if lesson["id"] in requested]
         need(len(chosen) == len(ids), "selection contains an unknown or non-leaf identifier")
         for lesson in chosen:
             need(not lesson["issues"], "blocked "+lesson["id"]+": "+"; ".join(lesson["issues"][:4]))
         return {"format":FORMAT, "source_sha256":self.source_sha256,
-                "items":[l["id"] for l in chosen]}
+                "items":[lesson["id"] for lesson in chosen]}
 
     def model(self, selection=None, *, sealed=False):
         selected = list(selection["items"]) if selection else []
-        lessons = [l for l in self.lessons if not sealed or l["id"] in selected]
-        keep = {r for l in lessons for r in l["closure"]}
+        lessons = [lesson for lesson in self.lessons if not sealed or lesson["id"] in selected]
+        keep = {r for lesson in lessons for r in lesson["closure"]}
         resources = [r for r in self.resources.values() if not sealed or r["id"] in keep]
         return {"schema":1, "view":"pack" if sealed else "review", "source_sha256":self.source_sha256,
                 "course":self.course,"lessons":lessons,"resources":resources,"selected":selected}
@@ -620,7 +622,7 @@ class Cartridge:
         from .web import render
         selection = self.selection(obj)
         model = self.model(selection, sealed=True)
-        files = sorted({p for l in model["lessons"] for p in l["files"]})
+        files = sorted({p for lesson in model["lessons"] for p in lesson["files"]})
         manifest = self.manifest(model,selection)
         need(len(manifest) <= TEXT_LIMIT and len(manifest)+sum(len(self.members[p]) for p in files)
              <= TOTAL_LIMIT, "projected cartridge exceeds profile limits")
@@ -632,7 +634,8 @@ class Cartridge:
                 i.external_attr = 0o100644 << 16
                 z.writestr(i, manifest if p == MANIFEST else self.members[p])
         subset = buf.getvalue()
-        reasons = [{"kind":"selected","from":l["id"],"to":l["resource"]} for l in model["lessons"]]
+        reasons = [{"kind":"selected","from":lesson["id"],"to":lesson["resource"]}
+                   for lesson in model["lessons"]]
         for r in model["resources"]:
             reasons += [{"kind":"dependency","from":r["id"],"to":d} for d in r["dependencies"]]
             reasons += [{"kind":"reference","from":r["id"],"to":e["resource"],

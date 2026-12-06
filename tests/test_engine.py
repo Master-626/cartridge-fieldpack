@@ -1,7 +1,6 @@
 """Exercise the public fixture and original in-memory edge cases; never open lesson markup."""
 from __future__ import annotations
 
-import contextlib
 import io
 import json
 import os

@@ -27,18 +27,22 @@ def main():
                 raise ValueError("Official schema changed; review the pin before continuing")
             file.write_bytes(data)
         schemas[url] = file.read_bytes()
-        if sha256(schemas[url]).hexdigest()!=digest: raise ValueError("Schema cache mismatch")
+        if sha256(schemas[url]).hexdigest()!=digest:
+            raise ValueError("Schema cache mismatch")
     class Locked(etree.Resolver):
         def resolve(self,url,pubid,context):
-            if url not in schemas: raise ValueError("Unlisted schema")
+            if url not in schemas:
+                raise ValueError("Unlisted schema")
             return self.resolve_string(schemas[url],context,base_url=url)
     xml = etree.XMLParser(no_network=True,load_dtd=False,resolve_entities=False)
     xml.resolvers.add(Locked())
     schema = etree.XMLSchema(etree.fromstring(schemas[MAIN],xml,base_url=MAIN))
     for path in a.cartridges:
         with ZipFile(path) as z:
-            if z.getinfo("imsmanifest.xml").file_size>1024*1024: raise ValueError("Oversize manifest")
+            if z.getinfo("imsmanifest.xml").file_size>1024*1024:
+                raise ValueError("Oversize manifest")
             manifest = z.read("imsmanifest.xml")
         schema.assertValid(etree.fromstring(manifest,xml))
         print("PASS: CC 1.1 manifest XSD:",path.name,sha256(manifest).hexdigest())
-if __name__=="__main__": main()
+if __name__=="__main__":
+    main()
